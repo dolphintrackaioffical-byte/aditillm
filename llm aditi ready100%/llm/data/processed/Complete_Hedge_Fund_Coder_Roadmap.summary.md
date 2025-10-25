@@ -1,0 +1,43 @@
+# Extracted Roadmap (heuristic)
+
+## Sample Bullets
+- Master Python (data types, control structures, OOP)
+- Learn Git & GitHub for version control
+- Understand IDEs (VS Code, PyCharm)
+- Basic Bash and Linux navigation
+- Arrays, Lists, Stacks, Queues
+- HashMaps, Trees, Graphs
+- Sorting, Searching, Dynamic Programming
+- Practice on LeetCode / HackerRank
+- Understand financial markets and instruments (stocks, forex, futures, options)
+- Learn how exchanges work (NSE/BSE/CME/NYSE etc.)
+- Basic Technical Analysis (candlesticks, indicators)
+- Quantitative trading concepts
+- NumPy, Pandas, Matplotlib, Seaborn
+- Statsmodels, Scipy for statistical analysis
+- yFinance, Alpha Vantage APIs
+- Backtesting libraries: Backtrader / Zipline
+- Learn SQL and NoSQL (MongoDB)
+- How to use and build REST APIs
+- Working with financial APIs: Alpha Vantage, TwelveData, Binance, Interactive Brokers
+- Design a modular trading system architecture
+- Understand event-driven programming
+- Multithreading and multiprocessing in Python
+- Momentum, Mean Reversion, Statistical Arbitrage
+- Machine Learning in Trading: Scikit-learn, XGBoost
+- Risk Management: Drawdown, Sharpe Ratio, Kelly Criterion
+- Regression, Classification, Clustering
+- Time Series Forecasting: ARIMA, LSTM
+- Reinforcement Learning: Q-learning, DQN
+- Basics of co-location, latency optimization
+- Use of C++ or Rust for microsecond execution
+- FIX protocol, order book processing
+- Docker, Kubernetes for deployment
+- Real-time monitoring, logging
+- Build dashboards with Plotly/Dash or Streamlit
+- Basic cybersecurity for trading systems
+- Logging, audit trails, data integrity
+- Understanding financial regulations (SEBI, SEC)
+- Create your own backtesting engine
+- Build portfolio trackers and signal generators
+- Deploy alerts and automated executions
